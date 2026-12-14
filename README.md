@@ -2,9 +2,13 @@
 
 # Denis Listiadi
 
-Frontend Developer
+Frontend & Fullstack Developer
 
-Building modern web applications with React and TypeScript while expanding into backend engineering.
+4+ years building web apps and dashboards with React, Vue, and TypeScript. Also work on the backend with Node.js, Python, and Laravel.
+
+[denislistiadi.my.id](https://denislistiadi.my.id) · [LinkedIn](https://linkedin.com/in/denis-listiadi)
+
+Open for remote full-time or freelance work.
 
 </div>
 
@@ -12,7 +16,8 @@ Building modern web applications with React and TypeScript while expanding into 
 
 <div align="center">
 
-React · Next.js · Vue · TypeScript · Node.js · PHP · Python · Docker
+TypeScript · React · Next.js · Vue · Nuxt · Tailwind CSS  
+Node.js · Hono · Express · Python · FastAPI · Laravel · PostgreSQL · Docker
 
 </div>
 
@@ -22,4 +27,3 @@ React · Next.js · Vue · TypeScript · Node.js · PHP · Python · Docker
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=denislistiadi&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=denislistiadi&layout=compact&count_private=true&theme=tokyonight&hide_border=true" />
 </p>
-
