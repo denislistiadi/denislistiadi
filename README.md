@@ -4,11 +4,9 @@
 
 Frontend & Fullstack Developer
 
-4+ years building web apps and dashboards with React, Vue, and TypeScript. Also work on the backend with Node.js, Python, and Laravel.
+4+ years building web apps with React, Vue, and TypeScript. Also work on the backend with Node.js, Python, and Laravel.
 
 [denislistiadi.my.id](https://denislistiadi.my.id) · [LinkedIn](https://linkedin.com/in/denis-listiadi)
-
-Open for remote full-time or freelance work.
 
 </div>
 
